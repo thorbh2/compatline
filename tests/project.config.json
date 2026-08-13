@@ -1,0 +1,12 @@
+{
+  "project": "63-compatline",
+  "className": "CompatLine",
+  "file": "compatline.py",
+  "create": "register_api",
+  "resolve": "analyze_compatibility_with_genlayer",
+  "archive": "archive_api",
+  "count": "get_api_count",
+  "get": "get_api",
+  "childA": "add_compatibility_rule",
+  "childB": "propose_change_set"
+}
