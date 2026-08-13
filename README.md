@@ -8,6 +8,7 @@ CompatLine is a GenLayer Bradbury application for API change compatibility and m
 
 | Layer | Implementation |
 | --- | --- |
+| Live app | [compatline-api.vercel.app](https://compatline-api.vercel.app) |
 | Network | GenLayer Bradbury, chain `4221` |
 | Contract | [`0xa387eD6F0Fa62769A2F66864b6454861BA6f57Fc`](https://explorer-bradbury.genlayer.com/address/0xa387eD6F0Fa62769A2F66864b6454861BA6f57Fc) |
 | Reasoning | validator-local `gl.nondet.web.get` with render fallback, `gl.nondet.exec_prompt`, custom consensus |
